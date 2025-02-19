@@ -70,6 +70,7 @@ For consumers, I have a long list of planned features, some of which are already
 - Support for more pictures per post
 - Editing posts
 - Posts that are visible only to followers for a limited time
+- Albums in your profile
 - Adding music to pictures
 
 Hopefully, some of these features will be valuable enough that users will subscribe, allowing me to fund an Android and Web version of Flashes. 
