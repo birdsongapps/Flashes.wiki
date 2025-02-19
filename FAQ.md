@@ -86,6 +86,10 @@ There are two main reasons:
 
 2. Building Flashes as a completely separate platform would require a large team and significant funding. Running an independent network means setting up infrastructure to host user-uploaded media and managing a dedicated moderation team to oversee content. As a solo developer, I simply don’t have the resources to provide these services at this time.
 
+## I'm hesitant to join Flashes—what if Bluesky isn’t the right platform for me long-term?
+
+The beauty of ATProto (the protocol Bluesky is built on) is that no one owns your data but you. You can easily host your data on your private server or pull it from the network if you ever want to leave. There is no lock-in like there was with other social media platforms.
+
 # Support
 
 ## How can I report issues or suggest features?
