@@ -1,6 +1,9 @@
 ## What is Flashes for Bluesky?
 Flashes is a photo/video-sharing app designed for the Bluesky social network. It provides a familiar and intuitive way to share visual content, similar to what users expect from other photo-sharing platforms.
 
+## Who's behind Flashes?
+Flashes was created by Sebastian Vogelsang, an IT consultant and iOS developer from Berlin with 15 years of experience in developing accessible iOS / iPadOS / macOS apps.
+
 ## What can I share on Flashes?
 You can share:
 - Up to 4 photos in a single post
