@@ -92,5 +92,5 @@ There are two main reasons:
 You can report issues [here](https://github.com/birdsongapps/Flashes/issues) or suggest new features [here](https://github.com/birdsongapps/Flashes/discussions/categories/ideas).
 
 ## How can I support Flashes?
-You can support Flashes by using the app, subscribing, providing feedback, and sharing it with others who enjoy visual content on Bluesky. Every bit of support helps bring Flashes to more platforms.
+You can support Flashes by using the app, subscribing, providing feedback, and sharing it with others who enjoy visual content on Bluesky. Every bit of support helps bring Flashes to more platforms. Find us on [Bluesky](https://bsky.app/profile/flashes.blue)
 
