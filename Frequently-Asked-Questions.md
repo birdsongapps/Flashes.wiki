@@ -1,5 +1,3 @@
-# Frequently Asked Questions
-
 ## What is Flashes?
 Flashes is an iOS app (iPadOS coming soon) that lets you share and organize visual content on Bluesky. With a clean, minimalist interface, it's designed specifically for photo and video sharing within the Bluesky community.
 
