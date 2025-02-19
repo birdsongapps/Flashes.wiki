@@ -75,3 +75,7 @@ For consumers, I have a long list of planned features, some of which are already
 Hopefully, some of these features will be valuable enough that users will subscribe, allowing me to fund an Android and Web version of Flashes. 
 
 Ultimately, I’d like Flashes to evolve into its own ATProto-based platform within the AT ecosystem while remaining compatible with Bluesky. This way, users can continue sharing their posts on Bluesky but won’t be required to do so.
+
+## How does the Portfolio function work?
+
+The Portfolio function allows you to showcase only the media you select on your Flashes profile, giving you control over how your profile appears to others. Additionally, you can choose to hide the media tab or any other tab on your profile for further customization.
