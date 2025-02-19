@@ -35,8 +35,16 @@ No. Flashes is a third-party app designed to enhance the photo-sharing experienc
 ## How can I report issues or suggest features?
 You can report issues (here)[Issues] or suggest new features (here)[Discussions].
 
-## Does Flashes support videos?
-Yes. You can post both photos and short videos through Flashes, just like you would with images.
-
 ## Will my content appear on Bluesky even if someone isn’t using Flashes?
 Yes. All posts made via Flashes are standard Bluesky posts, meaning they are visible to all Bluesky users, regardless of whether they use Flashes or not.
+
+## Can I use Flashes without posting on Bluesky?
+No. Since Flashes is currently a Bluesky client, everything you post on Flashes will also appear on Bluesky. However, posts made through Flashes are tagged with an 'invisible' tag. If you don’t want to see posts from Flashes in your everyday Bluesky experience, you can simply mute the tag flashes-app-ln3348nvl89 in Bluesky.
+
+## Will I be able to filter posts in Flashes?
+Yes. Soon, Flashes will offer a filtering option that allows users to see only content created by a photo/video-first Bluesky client, making it easier to browse visual content exclusively.
+
+## Android / Web when?!?!
+Flashes is developed by myself - a solo indie developer specializing in native iOS and iPadOS apps. The decision to launch on iOS first wasn’t about excluding Android users—it was about using the tools I know best to bring this to life as quickly as possible.
+
+That said, I absolutely want to support Android and Web in the future. The timeline for this depends on funding: either through external investment (which would speed things up) or by bootstrapping through subscriptions in the iOS app. The latter might take a little longer, but I’m confident there is a path forward.
