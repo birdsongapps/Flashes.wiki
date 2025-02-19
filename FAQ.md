@@ -48,3 +48,8 @@ Yes. Soon, Flashes will offer a filtering option that allows users to see only c
 Flashes is developed by myself - a solo indie developer specializing in native iOS and iPadOS apps. The decision to launch on iOS first wasn’t about excluding Android users—it was about using the tools I know best to bring this to life as quickly as possible.
 
 That said, I absolutely want to support Android and Web in the future. The timeline for this depends on funding: either through external investment (which would speed things up) or by bootstrapping through subscriptions in the iOS app. The latter might take a little longer, but I’m confident there is a path forward.
+
+## Will there be subscriptions?
+Yes. Flashes started as a side project that I’ve worked on in my free time alongside a full-time job. However, I want to take it further and commit more time to its development. For that to happen, the app needs to generate a sustainable income stream—both to support my family and to eventually expand the team, making Android and Web versions a reality.
+
+If you’ve used my other app, Skeets, you know that subscriptions offer valuable enhancements for a small price. Flashes will follow a similar model, providing features like post notifications, customization options, and multi-account support for subscribers.
