@@ -56,7 +56,7 @@ That said, I absolutely want to support Android and Web in the future. The timel
 ## Will there be subscriptions?
 Yes. Flashes started as a side project that I’ve worked on in my free time alongside a full-time job. However, I want to take it further and commit more time to its development. Subscriptions will help sustain the project and fund future development, including an Android and Web version.
 
-If you’ve used my other app, *Skeets*, you know that subscriptions offer valuable enhancements for a small price. Flashes will follow a similar model, providing features like post notifications, customization options, and multi-account support for subscribers.
+If you’ve used my other app, [Skeets](https://www.skeetsapp.com), you know that subscriptions offer valuable enhancements for a small price. Flashes will follow a similar model, providing features like post notifications, customization options, and multi-account support for subscribers.
 
 ## Will there be a shared subscription between Flashes and your other apps?
 Yes, but it won’t be available immediately. I need to set up the backend to handle the shared subscription, which will take a few weeks. In the meantime, I offer both monthly and yearly subscription plans, so you can choose whether to subscribe now or wait for the bundle option.
