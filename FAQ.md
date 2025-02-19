@@ -57,3 +57,21 @@ If you’ve used my other app, Skeets, you know that subscriptions offer valuabl
 ## Will there be a shared subscription between Flashes and your other apps?
 
 Yes, but it won’t be available immediately. I need to set up the backend to handle the shared subscription, which will take a few weeks. In the meantime, I offer both monthly and yearly subscription plans, so you can choose whether to subscribe now or wait for the bundle option.
+
+## What is the path forward for Flashes?
+After the App Store release, I want to continue developing features that empower creators to express themselves. This includes adding image manipulation tools and filters in the composer. 
+
+For consumers, I have a long list of planned features, some of which are already implemented but need more testing. These include:
+- Multi-account support
+- iPad layout improvements
+- Push notifications
+- Post notifications
+- Support for longer videos
+- Support for more pictures per post
+- Editing posts
+- Posts that are visible only to followers for a limited time
+- Adding music to pictures
+
+Hopefully, some of these features will be valuable enough that users will subscribe, allowing me to fund an Android and Web version of Flashes. 
+
+Ultimately, I’d like Flashes to evolve into its own ATProto-based platform within the AT ecosystem while remaining compatible with Bluesky. This way, users can continue sharing their posts on Bluesky but won’t be required to do so.
