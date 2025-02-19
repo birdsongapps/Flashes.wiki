@@ -1,6 +1,6 @@
-## General Information
+# General Information
 
-### What is Flashes for Bluesky?
+## What is Flashes for Bluesky?
 Flashes is a photo/video-sharing app designed for the Bluesky social network. It provides a familiar and intuitive way to share visual content, similar to what users expect from other photo-sharing platforms.
 
 ### Who's behind Flashes?
