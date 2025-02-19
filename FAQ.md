@@ -79,3 +79,9 @@ Ultimately, I’d like Flashes to evolve into its own ATProto-based platform wit
 ## How does the Portfolio function work?
 
 The Portfolio function allows you to showcase only the media you select on your Flashes profile, giving you control over how your profile appears to others. Additionally, you can choose to hide the media tab or any other tab on your profile for further customization.
+
+## Why don’t you build Flashes separate from Bluesky?
+There are two main reasons:
+1. I believe it’s a great advantage to have a large, unified social graph of over 30 million users with different apps selectively curating what they want to display. This way, Bluesky becomes appealing to users looking for a photo and video experience who may have previously been turned off by the microblogging focus. In the past, different types of content—photo sharing, video sharing, and microblogging—were siloed into separate networks. With Bluesky, everyone can interact within a single ecosystem while still experiencing the content they enjoy most.
+
+2. Building Flashes as a completely separate platform would require a large team and significant funding. Running an independent network means setting up infrastructure to host user-uploaded media and managing a dedicated moderation team to oversee content. As a solo developer, I simply don’t have the resources to provide these services at this time.
