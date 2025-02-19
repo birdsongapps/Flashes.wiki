@@ -1,5 +1,3 @@
-# Flashes for Bluesky – FAQ
-
 ## General Information
 
 ### What is Flashes for Bluesky?
