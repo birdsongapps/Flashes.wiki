@@ -9,6 +9,11 @@ Flashes was created by Sebastian Vogelsang, an IT consultant and iOS developer f
 ## Is Flashes an official Bluesky app?
 No. Flashes is a third-party app designed to enhance the photo-sharing experience on Bluesky. It is not affiliated with Bluesky PBC but integrates fully with the network.
 
+## Is Flashes its own network / platform?
+No. Flashes is not a standalone network but a Bluesky client built on the AT Protocol. This means all posts made on Flashes are part of the broader Bluesky ecosystem and visible to all Bluesky users. While Flashes provides a media-first experience, it does not operate as a separate platform.
+
+However, the long-term vision for Flashes is to evolve into an independent ATProto-based network with its own infrastructure, while still maintaining interoperability with Bluesky. This transition depends on funding, as setting up and maintaining a dedicated infrastructure requires significant resources. The goal is to give users more control over their content and experience, without being reliant on Bluesky’s network.
+
 # Using Flashes
 
 ## What can I share on Flashes?
