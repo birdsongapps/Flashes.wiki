@@ -38,7 +38,7 @@ For the best experience, consider creating a dedicated Bluesky account for your 
 No. Bluesky is a public network, and all posts, likes, and replies are public. Blocks and blocklists are also public, while mutes remain private. However, mutelists and their subscriptions are public.
 
 ## Can I delete my Flashes account?
-Yes, but deleting your Flashes account also deletes your associated Bluesky account. Be sure you want to remove your entire Bluesky presence before proceeding.
+Well, since there is no separate 'Flashes' account, you would essentially delete the Bluesky account you use with Flashes. Be sure you want to remove your entire Bluesky presence before proceeding. If you just want to discontinue using the app you can simply logout and remove it from your phone. Your Bluesky account will remain unchanged.
 
 # Features and Functionality
 
