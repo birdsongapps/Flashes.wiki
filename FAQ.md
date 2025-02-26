@@ -96,6 +96,11 @@ There are two main reasons:
 
 The beauty of ATProto (the protocol Bluesky is built on) is that no one owns your data but you. You can easily host your data on your private server or pull it from the network if you ever want to leave. There is no lock-in like there was with other social media platforms.
 
+## Why does Flashes require iOS 17 or later?
+Flashes takes advantage of the latest SwiftUI framework improvements introduced in iOS 17 and iOS 18. These updates allow me to build a fast, modern, and feature-rich app with a small codebase and limited resources. If I had to manually recreate these new system features for older iOS versions, development would slow down significantly, and Flashes wouldn’t be where it is today.
+
+That being said, the ultimate goal is to make Flashes as backward-compatible as possible in the future. However, for now, requiring iOS 17+ lets me focus on building new features rather than spending time maintaining workarounds for older iOS versions.
+
 # Support
 
 ## How can I report issues or suggest features?
